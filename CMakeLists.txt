@@ -1,0 +1,11 @@
+set(srv_files
+  srv/GetHandToTargetCoord.srv
+  srv/GetHandToTargetTF.srv
+  srv/Features.srv
+  srv/Feature3d.srv
+  srv/VlaRecordState.srv
+  srv/VlaUpdateTask.srv
+  srv/GetFingerAngle.srv
+  srv/PlanToPose.srv
+  srv/ModeCtrl.srv
+)

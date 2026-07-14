@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+build/
+install/
+log/
+*.pt
+*.pth
+*.onnx
+*.db3
+rosbag2_*/
